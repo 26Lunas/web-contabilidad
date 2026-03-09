@@ -1,0 +1,129 @@
+:root {
+  --primary: #0d47a1;
+  --primary-light: #1976d2;
+  --primary-soft: #e3f2fd;
+  --accent: #ff8f00;
+  --text-dark: #1f2933;
+  --text-muted: #6b7280;
+  --bg-light: #f5f7fb;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--text-dark);
+}
+
+.topbar {
+  background: var(--primary);
+  font-size: 0.85rem;
+}
+
+.logo-img {
+  height: 40px;
+  width: auto;
+}
+
+.navbar .nav-link {
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: var(--primary);
+}
+
+.language-switch .btn-link {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.language-switch .btn-link.active {
+  color: var(--primary);
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #ffffff 0%, #f4f7fb 45%, #e3f2fd 100%);
+}
+
+.hero-cta {
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+
+.hero-cta:hover {
+  background-color: #ff6f00;
+  border-color: #ff6f00;
+}
+
+.hero-card {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.hero-image {
+  object-fit: cover;
+}
+
+.hero-floating-card {
+  position: absolute;
+  left: 50%;
+  bottom: 10%;
+  transform: translateX(-50%);
+}
+
+.service-card {
+  background-color: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(15, 23, 42, 0.12);
+}
+
+.service-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-icon i {
+  font-size: 40px;
+  color: var(--primary);
+}
+
+.about-image-wrapper img {
+  object-fit: cover;
+  min-height: 260px;
+}
+
+.about-signature-card {
+  border: none;
+}
+
+.footer {
+  background: #071528;
+}
+
+.footer .logo-img {
+  height: 32px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.honeypot-field {
+  display: none;
+}
+
+@media (max-width: 767.98px) {
+  .hero-floating-card {
+    position: static;
+    transform: none;
+    margin-top: 1rem;
+  }
+}
+
